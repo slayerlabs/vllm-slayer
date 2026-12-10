@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-slayer"
+version = "0.1.0"
+description = "Out-of-tree vLLM plugin for Slayer1B (QK-norm + interleaved RoPE + value residual)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.entry-points."vllm.general_plugins"]
+slayer = "vllm_slayer:register"
